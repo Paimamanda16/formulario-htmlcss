@@ -1,0 +1,134 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(img/belos-campos-de-flores-florescentes-na-primavera.jpg);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  
+}
+
+.login-container {
+  width: 100%;
+  max-width: 380px;
+  padding: 30px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login {
+  text-align: center;
+  color: #f9f6f9;
+  cursor: pointer;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.input-group {
+  position: relative;
+  width: 100%;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 10px 10px 40px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: #430c3e;
+  transition:0.3s;
+  border: 2px solid #ccbecc;
+  cursor: pointer;
+}
+
+.input-group i {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #faf9fa;
+  cursor: pointer;
+}
+
+input::placeholder {
+  color: #fffeff;
+  font-size: 12px;
+  cursor: pointer;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+ 
+}
+
+.remember {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  cursor: pointer;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+span{
+  color:#faf9fa;
+  cursor: pointer;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+}
+.forgot {
+  color: #fff;
+  cursor: pointer;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn {
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  color:#fcf8fc;
+  font-size: 18px;
+  cursor: pointer;
+  transition:0.3s;
+  border: 2px solid #ccbecc;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  
+}
+
+.btn:hover {
+  background: #fbd5f8;
+}
+
+.signup {
+  text-align: center;
+}
+
+.signup a {
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  
+}
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+
+    input, button {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
